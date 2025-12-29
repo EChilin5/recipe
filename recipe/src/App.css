@@ -1,0 +1,72 @@
+body {
+  background-color: #f3e5d8;
+}
+@media (min-width: 600px) {
+  body {
+  background-color: #f3e5d8;
+}
+  .main {
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    background-color: white;
+    color: black;
+    padding: 5%;
+    border-radius: 10px;
+  }
+
+  .main-dish-img {
+    width: 100%;
+  }
+
+  .text-bold {
+    font-weight: bold;
+  }
+
+  .prep-time {
+    background-color: #fff7fc;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .prep-time li::marker {
+    color: #5c1e37;
+  }
+
+  .th-row {
+    width: 50%;
+  }
+  .th-col {
+    width: 500px;
+    padding-left: 10px;
+  }
+  .th-col-right {
+    color: #a1786d;
+    width: 500px;
+    padding-left: 10px;
+    font-weight: bold;
+  }
+
+  .prep-time-title {
+    color: #68354c;
+  }
+
+  .ingredient-title,
+  .instruction-title,
+  .nutrition-title {
+    color: #a1786d;
+  }
+
+  li::marker {
+    color: #a1786d;
+    font-weight: bold;
+  }
+}
+
+@media (min-width: 390px) {
+  .main {
+    margin: 0px;
+  }
+}
